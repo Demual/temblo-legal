@@ -30,7 +30,7 @@
 <body>
 
 <h1>Política de privacidad</h1>
-<p class="fecha">Aplicación <strong>Tembló</strong> (<code>com.jrsoft.terremotos</code>) · Última actualización: 22 de diciembre de 2026</p>
+<p class="fecha">Aplicación <strong>Tembló</strong> (<code>com.jrsoft.terremotos</code>) · Última actualización: 23 de diciembre de 2026</p>
 
 <div class="clave">
 <p><strong>En una frase:</strong> esta aplicación no tiene cuentas de usuario, no registra quién eres y no envía tu ubicación a sus servidores. Tu ubicación se usa <em>dentro del teléfono</em> para calcular a qué distancia han ocurrido los terremotos.</p>
@@ -87,7 +87,8 @@
 <p>La dirección IP queda en los registros técnicos del servidor de esta aplicación, que sirven para diagnosticar errores y detectar abusos. No se cruza con ningún otro dato porque no hay ningún otro dato con el que cruzarla: las peticiones no llevan identificador de usuario ni de dispositivo.</p>
 
 <h3>Identificador de notificaciones</h3>
-<p>Si activas los avisos, Firebase Cloud Messaging asigna a tu instalación un identificador propio para poder entregar los mensajes. Es un identificador del dispositivo, no tuyo, y se renueva si desinstalas y reinstalas la aplicación. Desactivar los avisos en la app cancela las suscripciones. Firebase conserva ese identificador hasta que se borra y, después, hasta 180 días en sus copias de seguridad.</p>
+<p>Al abrir la aplicación, aunque no actives los avisos, Firebase Cloud Messaging, de Google, asigna a tu instalación un identificador propio, que sirve para entregar los avisos. Es un identificador del dispositivo, no tuyo, y se renueva si desinstalas y reinstalas la aplicación. A él van unidas las suscripciones de tus zonas. Las que ya no hacen falta se cancelan al apagar «Recibir avisos» en la app, o al apagar, quitar o cambiar la zona (de sitio o de magnitud). Para eso hace falta conexión a Internet: sin ella, o si cierras la app enseguida, pueden quedar algunas sin cancelar, aunque la app solo te enseñará los avisos que tengas puestos. Quitar solo el permiso de notificaciones en Android no las cancela: dejas de ver los avisos, pero Google conserva las suscripciones. Firebase borra el identificador tras 270 días sin actividad y lo conserva, después, hasta 180 días en sus copias de seguridad.</p>
+<p>Hasta la versión 1.1.8, si faltaba el permiso de notificaciones, la app se suscribía igual, y apagar los avisos, o quitar o cambiar la zona, no cancelaba las suscripciones. Si te puede haber quedado alguna suscripción sin cancelar, desinstala la aplicación y vuelve a instalarla: tu móvil tendrá un identificador nuevo, sin esas suscripciones. Perderás las zonas y los ajustes que tengas.</p>
 
 <h3>Configuración remota de la publicidad</h3>
 <p>Para poder ajustar o retirar la publicidad sin publicar una versión nueva (por ejemplo, después de un terremoto grave), la aplicación consulta a <strong>Firebase Remote Config</strong>, de Google, dónde y con qué frecuencia mostrar anuncios. Esa consulta lleva un identificador de la instalación que genera Firebase, pero ningún dato tuyo ni tu ubicación.</p>
@@ -163,7 +164,7 @@
 <p>Si resides en la Unión Europea, el RGPD te reconoce los derechos de acceso, rectificación, supresión, limitación, portabilidad y oposición. En la práctica, fuera de tu teléfono JR Soft solo guarda los registros técnicos del servidor con tu dirección IP, que se borran solos a los 30 días, y los mensajes que nos mandas (para pedir una copia de ellos, o que los corrijamos o los borremos, escríbenos a <a href="mailto:contacto@jrsoft.es">contacto@jrsoft.es</a>):</p>
 <ul>
   <li><strong>Supresión:</strong> desinstalar la aplicación borra todo lo que guarda en tu teléfono. Los registros con la dirección IP se borran solos a los 30 días. El identificador de notificaciones lo guarda Firebase, de Google, como se explica en «Identificador de notificaciones».</li>
-  <li><strong>Oposición y retirada del consentimiento:</strong> la publicidad personalizada, desde <em>Ajustes → Opciones de privacidad de los anuncios</em>; la ubicación y los avisos, quitando el permiso en Android o desactivando los avisos.</li>
+  <li><strong>Oposición y retirada del consentimiento:</strong> la publicidad personalizada, desde <em>Ajustes → Opciones de privacidad de los anuncios</em>; la ubicación, quitando el permiso en Android; y los avisos, apagando «Recibir avisos» en la app con conexión a Internet (sin el permiso de notificaciones, hace falta la versión 1.1.9 o posterior). Quitar solo el permiso de notificaciones hace que no los veas, pero no cancela las suscripciones.</li>
   <li><strong>Acceso:</strong> para los registros del servidor, escríbenos a la dirección de contacto; también puedes hacerlo para oponerte a su uso. Como no hay cuentas ni identificadores de usuario, no sabemos cuáles son tuyos, salvo que nos des datos para localizarlos, como tu dirección IP y la fecha y la hora en que usaste la aplicación.</li>
 </ul>
 <p>También puedes reclamar ante la autoridad de control de tu país. En España es la <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.</p>
